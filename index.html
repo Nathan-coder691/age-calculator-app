@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Age calculator app</title>
+
+
+</head>
+<body>
+      <main>
+        <div class="card">
+          <div class="input">
+<div>
+  <label for="day-input">Day</label>
+  <input type="number" id="day-input" placeholder="DD" class="day" min="1" max="31">
+   <span class="span hidden a">Invalid date it must be less than the month day</span>
+</div>
+
+<div>
+  <label for="month-input">Month</label>
+  <input type="number" id="month-input" placeholder="MM" class="month" min="1" max="12">
+  <span class="span hidden b">Invalid month</span>
+</div>
+
+<div>
+  <label for="year-input">Year</label>
+  <input type="number" id="year-input" placeholder="YYYY" class="year" min="1900" max="2100">
+  <span class="span hidden c">Inlvalid year</span>
+</div>
+          </div>
+          <div class="line">
+          <hr><button><img src="assets/images/icon-arrow.svg" alt="arrow icon"></button>
+        </div>
+          <h1><span id="Y">--</span> Years</h1>
+          <h1><span id="M">--</span> Months </h1>
+          <h1><span id="D">--</span> Days </h1>
+        </div>
+        <div class="attribution">
+    <span style="color:black;">Challenge by</span> <a href="https://www.frontendmentor.io?ref="challenge target="_blank">Frontend Mentor</a>. 
+    <span style="color:black;">Coded by</span> <a href="#">Nathan Bayelign</a>.
+  </div>
+      </main>
+  
+  
+
+
+  <script src="script.js"></script>
+</body>
+</html>
